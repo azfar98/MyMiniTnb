@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MyMiniTnb.Pages.ProfilePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Profile">
+
+    <VerticalStackLayout Padding="20" Spacing="16">
+        <Label Text="Profile" FontSize="20" FontAttributes="Bold"/>
+        
+        <Label Text="Account Settings" FontSize="16" />
+        <Label Text="View and manage your account details here." Opacity="0.7" />
+        
+        <Button Text="Logout" Clicked="OnLogoutClicked" />
+    </VerticalStackLayout>
+</ContentPage>
+
+
